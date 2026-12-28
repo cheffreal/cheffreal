@@ -1,23 +1,52 @@
-<div align="center">
+# 👋 Hey, I'm Ertu
 
-<img src="https://raw.githubusercontent.com/cheffreal/cheffreal/main/assets/header.svg" width="100%" alt="Fırat Tekin - ERTSoftware" />
+### Founder of [CheffYazılım](https://cheffyazilim.com) | Software Developer
 
-**Yazılım Geliştirici · ERTSoftware Kurucu Ortağı**
+I build software that solves real problems.
 
-Web, masaüstü ve yapay zekâ tabanlı sistemler geliştiriyorum.
+I'm an independent software developer and entrepreneur focused on creating modern business applications, automation systems, SaaS platforms and digital products.
 
-</div>
+My goal is simple: **Turn ideas into useful technology.**
 
-### Teknolojiler
+---
 
-`TypeScript` · `JavaScript` · `PHP` · `Python` · `C++` · `C#` · `Next.js` · `React` · `Electron` · `Node.js`
+## 🚀 About Me
 
-### Neler yapıyorum?
+- 🏢 Founder of **[CheffYazılım](https://cheffyazilim.com)**
+- 💻 Building desktop applications, web platforms and business software.
+- ⚙️ Interested in automation, AI-powered systems and scalable architectures.
+- 🧠 Always learning, experimenting and building new things.
+- 🌍 Based in Türkiye.
 
-**Full-stack geliştirme** · **Ticari yazılımlar** · **Yapay zekâ entegrasyonları** · **Çoklu ajan sistemleri** · **Otomasyon**
+## 🛠️ Technologies
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,electron,postgres,git,github,vscode" />
+</p>
 
-[Projeler](https://github.com/cheffreal?tab=repositories) · **ERTSoftware**
+## 🏢 What I'm Building
 
-</div>
+**CheffYazılım**
+
+Developing software solutions that help businesses manage their operations, simplify workflows and grow through technology.
+
+🌐 Website: https://cheffyazilim.com
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ertucuk&show_icons=true&theme=transparent&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ertucuk&layout=compact&theme=transparent&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ertucuk&theme=transparent&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  **Ideas become products. Products create possibilities.**
+  <br/>
+  <a href="https://cheffyazilim.com">CHEFFYAZILIM.COM</a>
+</p>
