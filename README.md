@@ -50,7 +50,11 @@ Developing software solutions for restaurants, service businesses and organizati
 
 <br><br>
 
-<img width="96%" src="https://raw.githubusercontent.com/cheffreal/cheffreal/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cheffreal/cheffreal/output/github-contribution-grid-snake-dark.svg?v=a0eba49">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cheffreal/cheffreal/output/github-contribution-grid-snake.svg?v=a0eba49">
+  <img width="96%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/cheffreal/cheffreal/output/github-contribution-grid-snake.svg?v=a0eba49">
+</picture>
 
 </div>
 
