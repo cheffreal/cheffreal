@@ -5,8 +5,8 @@
   <img src="assets/light/header.svg" alt="Fırat Tekin — software developer and founder" width="100%">
 </picture>
 
-<a href="https://cheffyazilim.com"><img src="https://img.shields.io/badge/CheffYaz%C4%B1l%C4%B1m-Official%20Website-d6ad60?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="CheffYazılım"></a>
-<a href="https://github.com/cheffreal"><img src="https://img.shields.io/badge/GitHub-cheffreal-171717?style=for-the-badge&logo=github" alt="GitHub"></a>
+<a href="https://cheffyazilim.com"><img src="https://img.shields.io/badge/CheffYaz%C4%B1l%C4%B1m-Official%20Website-d6ad60?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="CheffYazılım website"></a>
+<a href="https://github.com/cheffreal"><img src="https://img.shields.io/badge/GitHub-cheffreal-171717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
 
 </div>
 
@@ -27,35 +27,42 @@ I'm **Fırat Tekin**, founder of **[CheffYazılım](https://cheffyazilim.com)** 
 </picture>
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron,postgres,html,css,git,github,vscode&theme=dark" alt="Technology icons">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron,postgres,html,css,git,github,vscode&theme=dark" alt="Technology stack icons">
 </div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg">
-  <img src="assets/light/projects.svg" alt="Projects" width="100%">
+  <img src="assets/light/projects.svg" alt="Selected work" width="100%">
 </picture>
 
-**[CheffYazılım](https://cheffyazilim.com)** — developing software solutions for restaurants, service businesses and other organizations, with an emphasis on reliable workflows and modern user experiences.
+<div align="center">
+
+**[CheffYazılım](https://cheffyazilim.com)**
+
+Software solutions for restaurants, service businesses and organizations — designed around practical workflows and reliable day-to-day operations.
+
+<a href="https://cheffyazilim.com"><img src="https://img.shields.io/badge/EXPLORE-CHEFFYAZILIM.COM-d6ad60?style=for-the-badge&labelColor=171717&logo=googlechrome&logoColor=d6ad60" alt="Explore CheffYazılım"></a>
+
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg">
-  <img src="assets/light/projects.svg" alt="GitHub activity" width="100%">
+  <img src="assets/light/stats.svg" alt="GitHub activity" width="100%">
 </picture>
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=cheffreal&show_icons=true&hide_border=true&bg_color=00000000&title_color=d6ad60&icon_color=d6ad60&text_color=9f9f9f&include_all_commits=true" alt="GitHub statistics">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cheffreal&layout=compact&hide_border=true&bg_color=00000000&title_color=d6ad60&text_color=9f9f9f" alt="Top languages">
-<br>
-<img src="https://streak-stats.demolab.com?user=cheffreal&hide_border=true&background=00000000&ring=d6ad60&fire=d6ad60&currStreakLabel=d6ad60&sideLabels=9f9f9f&dates=777777" alt="GitHub contribution streak">
-<br>
-<img src="https://raw.githubusercontent.com/cheffreal/cheffreal/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake">
+
+<a href="https://github.com/cheffreal?tab=repositories"><img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-d6ad60?style=for-the-badge&logo=github&logoColor=111111" alt="View repositories"></a>
+
 </div>
 
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg">
   <img src="assets/light/footer.svg" alt="Ideas into products" width="100%">
 </picture>
 
+<div align="center">
+
 <a href="https://cheffyazilim.com">CHEFFYAZILIM.COM</a> · <a href="https://github.com/cheffreal">GITHUB</a>
+
 </div>
